@@ -17,7 +17,7 @@
     "@nuxtjs/tailwindcss": "^6.12.2",
     "@pinia/nuxt": "^0.7.0",
     "@snippy/ui": "workspace:*",
-    "better-auth": "^1.0.7",
+    "better-auth": "^1.1.6",
     "nuxt": "^3.14.1592",
     "shadcn-nuxt": "^0.11.3",
     "vue": "latest",
@@ -27,6 +27,6 @@
     "@nuxt/kit": "^3.14.1592",
     "@snippy/eslint-config": "workspace:*",
     "tailwindcss": "^3.4.15",
-    "vite": "^6.0.1"
+    "vite": "^6.0.9"
   }
 }
