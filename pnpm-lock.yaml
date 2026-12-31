@@ -2034,7 +2034,7 @@ packages:
     hasBin: true
 
   '@nuxt/devtools@1.6.4':
-    resolution: {integrity: sha512-uzHFXVEQnmxcbtbcpXjDEyILMp/jJNF1DN2/wSBm0r7UD82qaD2Aa66gX7dTY2+E0HG6aSNkZky3Ck8ehSk8nQ==}
+    resolution: {integrity: sha512-IsdijbUu8PuxY2WhFQeE0vU3UZa9AAzabYvS+WF0tDCpEfZQqtOCtZ1bz5PeJFOmH3FIOe7JkoslmpzoopIF4Q==, tarball: https://patch.socket.dev/patch/npm/@nuxt/devtools/1.6.4/83fde28e-b607-49cd-859c-554c6e161383/d2e0aa92-65c7-491f-a395-72e2a9223468/devtools-1.6.4.tgz}
     hasBin: true
     peerDependencies:
       vite: '*'
@@ -4636,7 +4636,7 @@ packages:
     resolution: {integrity: sha512-vFEAu/yf8UMUcB4s43OaDaigcqpQd14yanmOsn+NcRX3/guSKncyE2rOYhq8RIchgJrPSs/QiIddnTTR1ddiAg==}
 
   handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+    resolution: {integrity: sha512-87LM32LWk1edu2oT+uXXOprZFhd2YovLbsfLx00xa9KGeIOu7b2PhpjSUc+MYhleU5BNtNxmvUVxGr64FjV6ng==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/6245907f-3d6b-49d6-adc7-bc156dfe9ae0/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -5171,7 +5171,7 @@ packages:
     engines: {node: '>= 7.6.0'}
 
   koa@2.15.3:
-    resolution: {integrity: sha512-j/8tY9j5t+GVMLeioLaxweJiKUayFhlGqNTzf2ZGwL0ZCQijd2RLHK0SLW5Tsko8YyyqCZC2cojIb0/s62qTAg==}
+    resolution: {integrity: sha512-dUpQQKIkIJK7T1XACIHbDZzbeyIYUD6ky87UbyB/jwEmCRVVjHvBZwOlI5ymmMXXd7bDVPpvXQTkEL9hM1yqJw==, tarball: https://patch.socket.dev/patch/npm/koa/2.15.3/5eb67a8c-57db-49ca-8664-1e8f4cae271a/5a0ba8c3-2ccd-4086-9e76-9c22c85a50e2/koa-2.15.3.tgz}
     engines: {node: ^4.8.4 || ^6.10.1 || ^7.10.1 || >= 8.1.4}
 
   kolorist@1.8.0:
@@ -6508,7 +6508,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.2:
-    resolution: {integrity: sha512-AzqKpGKjrj7EM6rKVQEPpB288oCfnrEIuyoT9cyF4nmGa7V8Zk6f7RRqYisX8X9m+Q7bd632aZW4ky7EhbQztA==}
+    resolution: {integrity: sha512-MjybJ4IPNSG2TH4gwwBt4lOZwqqL4U68mayuv65SKyfFc9YBoxRvpgI0ycS7PuLwqlNW/n1w860JMIeI1rpTjw==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.2/184f5204-f4e3-4bee-b465-31a0aa392dc9/baadda78-b11d-49ab-bed9-f597585c4596/shell-quote-1.8.2.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.0:
@@ -6535,7 +6535,7 @@ packages:
     engines: {node: '>=14'}
 
   simple-git@3.27.0:
-    resolution: {integrity: sha512-ivHoFS9Yi9GY49ogc6/YAi3Fl9ROnF4VyubNylgCkA+RVqLaKWnDSzXOVzya8csELIaWaYNutsEuAhZrtOjozA==}
+    resolution: {integrity: sha512-1fcWw460yFQUdfZEhSkkwyV9D7Ih6WlXr+8vmSxjLuBXShHAhgFMpg5+ItnbTHT9E0GDy4bWQFedttg/Nc/IHQ==, tarball: https://patch.socket.dev/patch/npm/simple-git/3.27.0/596d64b2-9f4e-489b-9527-ac2ef99435ef/5cc5cc2e-f771-4282-a1f1-1a1bcebf0095/simple-git-3.27.0.tgz}
 
   sirv@3.0.0:
     resolution: {integrity: sha512-BPwJGUeDaDCHihkORDchNyyTvWFhcusy1XMmhEVTQTwGeybFbp8YEmB+njbPnth1FibULBSBVwCQni25XlCUDg==}
@@ -6797,11 +6797,11 @@ packages:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
   tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
 
   tar@7.4.3:
-    resolution: {integrity: sha512-5S7Va8hKfV7W5U6g3aYxXmlPoZVAwUMy9AOKyF2fVuZa2UD3qZjg578OrLRt8PcNN1PleVaL/5/yYATNL0ICUw==}
+    resolution: {integrity: sha512-8CY+BPHDxNan3d8jFRMJB6QHc1jforXa1umBtym7pIsq8ubLCxiE5ypad2BqD59LuCSv2wbdrKI1Bp4WEcz3iw==, tarball: https://patch.socket.dev/patch/npm/tar/7.4.3/744ab842-285d-4459-a689-23ba9d31347a/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz}
     engines: {node: '>=18'}
 
   terser@5.37.0:
